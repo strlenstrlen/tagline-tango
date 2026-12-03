@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tagline Tango</title>
+  <meta name="description" content="Match the AWS re:Invent booth slogan to the vendor. Five rounds, three choices each.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="brand">
+      <img class="brand-mark" src="favicon.svg" alt="">
+      <div>
+        <h1>Tagline Tango</h1>
+        <p class="tagline">Match the re:Invent booth slogan to the vendor</p>
+      </div>
+    </header>
+
+    <!-- Start screen -->
+    <section id="screen-start" class="screen" hidden>
+      <div class="card hero">
+        <p class="lede">Every booth on the expo floor shouted a slogan. Can you tell who said what?</p>
+        <ul class="rules">
+          <li><strong>5</strong> rounds</li>
+          <li><strong>3</strong> slogans per vendor</li>
+          <li><strong>1</strong> point per match</li>
+        </ul>
+        <div class="actions">
+          <button id="btn-resume" class="btn btn-primary" hidden>Resume game</button>
+          <button id="btn-start" class="btn btn-primary">Start dancing</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Question screen -->
+    <section id="screen-play" class="screen" hidden>
+      <div class="status">
+        <span id="round-label">Round 1 of 5</span>
+        <ol id="pips" class="pips" aria-hidden="true"></ol>
+        <span id="score-label">Score 0</span>
+      </div>
+      <div class="card question">
+        <div id="logo-tile" class="logo-tile">
+          <img id="vendor-logo" alt="">
+        </div>
+        <h2 id="vendor-name" class="vendor-name"></h2>
+        <p class="prompt">Which slogan was on their booth?</p>
+        <div id="choices" class="choices" role="group" aria-label="Slogan choices"></div>
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+        <div class="actions">
+          <button id="btn-next" class="btn btn-primary" hidden>Next vendor</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results screen -->
+    <section id="screen-result" class="screen" hidden>
+      <div class="card result">
+        <p class="result-kicker">Final score</p>
+        <p class="result-score"><span id="final-score">0</span><span class="of">/5</span></p>
+        <p id="result-message" class="result-message"></p>
+        <ol id="recap" class="recap"></ol>
+        <div class="actions">
+          <button id="btn-again" class="btn btn-primary">Play again</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Score board (shown on start and result screens when history exists) -->
+    <section id="scoreboard" class="card scoreboard" hidden aria-labelledby="sb-title">
+      <div class="sb-head">
+        <h2 id="sb-title">Your scoreboard</h2>
+        <button id="btn-clear" class="btn-link" type="button">Clear history</button>
+      </div>
+      <dl class="sb-stats">
+        <div><dt>Last game</dt><dd id="sb-last">–</dd></div>
+        <div><dt>Best</dt><dd id="sb-best">–</dd></div>
+        <div><dt>Average</dt><dd id="sb-avg">–</dd></div>
+        <div><dt>Games</dt><dd id="sb-games">0</dd></div>
+      </dl>
+      <ol id="sb-history" class="sb-history"></ol>
+    </section>
+
+    <footer class="foot">
+      Fan-made game. Logos and slogans belong to their owners. Scores stay in this browser.
+    </footer>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+// Vendor booth slogans from AWS re:Invent.
+// Source: the "Company / Slogan" sheet, with obvious typos fixed
+// (Reddis -> Redis, KnowB4 -> KnowBe4, "mees" -> "meets").
+// tile: background the logo sits on ("light" or "dark"), chosen so the logo stays readable.
+window.TT_VENDORS = [
+  { name: "TrendAI",       slogan: "AI Fearlessly",                                                   logo: "logos/trendai.svg",      tile: "dark"  },
+  { name: "SAP",           slogan: "Bring out your best",                                             logo: "logos/sap.svg",          tile: "light" },
+  { name: "IBM",           slogan: "AI speed meets enterprise control",                               logo: "logos/ibm.svg",          tile: "light" },
+  { name: "Dash0",         slogan: "Ship more. Break less.",                                          logo: "logos/dash0.svg",        tile: "dark"  },
+  { name: "Concentric AI", slogan: "Secure the data that powers AI",                                  logo: "logos/concentric.png",   tile: "light" },
+  { name: "HAProxy",       slogan: "The world's fastest application delivery and security platform",  logo: "logos/haproxy.svg",      tile: "dark"  },
+  { name: "Fortinet",      slogan: "One fabric. Every layer of AWS secured.",                         logo: "logos/fortinet.svg",     tile: "light" },
+  { name: "Genpact",       slogan: "The Agentic Operations company",                                  logo: "logos/genpact.svg",      tile: "dark"  },
+  { name: "Redis",         slogan: "See how fast feels.",                                             logo: "logos/redis.svg",        tile: "light" },
+  { name: "Kong",          slogan: "AI Connectivity for the Agent-Native business",                   logo: "logos/kong.svg",         tile: "dark"  },
+  { name: "Cohesity",      slogan: "Resilience Everywhere",                                           logo: "logos/cohesity.svg",     tile: "light" },
+  { name: "F5",            slogan: "AI in production. Governed. Secured.",                            logo: "logos/f5.svg",           tile: "light" },
+  { name: "ResolveAI",     slogan: "Machines on call for humans",                                     logo: "logos/resolveai.svg",    tile: "light" },
+  { name: "Cyera",         slogan: "The Trust Layer for the Agentic Enterprise",                      logo: "logos/cyera.svg",        tile: "light" },
+  { name: "Datadog",       slogan: "Observe your AI. Act autonomously.",                              logo: "logos/datadog.png",      tile: "light" },
+  { name: "Salesforce",    slogan: "Hey AI, meet the #1 CRM",                                         logo: "logos/salesforce.svg",   tile: "light" },
+  { name: "CrowdStrike",   slogan: "We secure AI. We stop breaches.",                                 logo: "logos/crowdstrike.svg",  tile: "light" },
+  { name: "Drata",         slogan: "The agentic trust management platform",                           logo: "logos/drata.png",        tile: "dark"  },
+  { name: "KnowBe4",       slogan: "Secure the digital workforce",                                    logo: "logos/knowbe4.svg",      tile: "light" },
+  { name: "New Relic",     slogan: "Intelligent observability",                                       logo: "logos/newrelic.svg",     tile: "light" },
+  { name: "Arize",         slogan: "AI observability and evaluation for agents",                      logo: "logos/arize.svg",        tile: "light" },
+  { name: "Chainguard",    slogan: "Open source without malware or vulns",                            logo: "logos/chainguard.svg",   tile: "light" },
+  { name: "Semgrep",       slogan: "Agent native code security",                                      logo: "logos/semgrep.svg",      tile: "light" },
+  { name: "ManageEngine",  slogan: "Power your IT with full-stack observability",                     logo: "logos/manageengine.svg", tile: "light" },
+  { name: "Thales",        slogan: "Enterprise security for builders",                                logo: "logos/thales.svg",       tile: "light" },
+  { name: "Zenity",        slogan: "Security AI agents at the decision layer",                        logo: "logos/zenity.svg",       tile: "light" },
+  { name: "HCLTech",       slogan: "AI that delivers ROI",                                            logo: "logos/hcltech.svg",      tile: "light" },
+  { name: "Checkmarx",     slogan: "Agentic AppSec for the AI era",                                   logo: "logos/checkmarx.svg",    tile: "light" },
+  { name: "7AI",           slogan: "Foundational AI security",                                        logo: "logos/7ai.svg",          tile: "light" },
+  { name: "Okta",          slogan: "Secure every identity, from machine to human",                    logo: "logos/okta.svg",         tile: "dark"  },
+  { name: "Check Point",   slogan: "We secure your AI transformation",                                logo: "logos/checkpoint.svg",   tile: "light" },
+  { name: "Wallarm",       slogan: "API Security that Runs Itself",                                   logo: "logos/wallarm.svg",      tile: "light" },
+];
