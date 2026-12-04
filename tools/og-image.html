@@ -1,0 +1,54 @@
+<!doctype html>
+<!-- Source for og-image.png (1200x630). Re-render with tools/render-og.sh -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../css/styles.css">
+<style>
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body { background-attachment: scroll; }
+  .og { width: 1200px; height: 630px; display: grid; grid-template-columns: 1fr 470px; gap: 48px; padding: 64px 64px 56px; align-items: center; }
+  .og-brand { display: flex; align-items: center; gap: 18px; margin-bottom: 26px; }
+  .og-brand img { width: 84px; height: 84px; }
+  .og h1 {
+    margin: 0; font-size: 78px; line-height: 1; letter-spacing: -0.03em;
+    background: linear-gradient(90deg, var(--orange), var(--pink) 55%, var(--violet));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .og-sub { font-size: 34px; line-height: 1.25; margin: 0 0 30px; max-width: 18ch; }
+  .og-sub em { font-style: normal; color: var(--orange); }
+  .og-chips { display: flex; gap: 12px; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; }
+  .og-chips li { font-size: 22px; background: var(--bg-2); border: 1px solid var(--card-border); border-radius: 999px; padding: 10px 18px; color: var(--muted); }
+  .og-chips strong { color: var(--text); }
+  .og-card { padding: 22px; transform: rotate(2deg); }
+  .og-card .logo-tile { height: 120px; margin-bottom: 14px; }
+  .og-card .logo-tile img { max-height: 60px; }
+  .og-card .prompt { font-size: 18px; margin-bottom: 12px; text-align: center; }
+  .og-card .choices { gap: 10px; }
+  .og-card .choice { font-size: 18px; padding: 12px 14px; }
+  .og-card .choice.hover { border-color: var(--violet); background: #1b2344; }
+</style>
+</head>
+<body>
+  <div class="og">
+    <div>
+      <div class="og-brand"><img src="../favicon.svg" alt=""><h1>Tagline Tango</h1></div>
+      <p class="og-sub">Which vendor had which <em>re:Invent</em> booth slogan?</p>
+      <ul class="og-chips">
+        <li><strong>5</strong> rounds</li>
+        <li><strong>3</strong> choices</li>
+        <li><strong>32</strong> vendors</li>
+      </ul>
+    </div>
+    <div class="card og-card">
+      <div class="logo-tile light"><img src="../logos/wallarm.svg" alt=""></div>
+      <p class="prompt">Which slogan was on their booth?</p>
+      <div class="choices">
+        <div class="choice"><span class="key">1</span><span class="text">Ship more. Break less.</span></div>
+        <div class="choice hover"><span class="key">2</span><span class="text">API Security that Runs Itself</span></div>
+        <div class="choice"><span class="key">3</span><span class="text">Resilience Everywhere</span></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
