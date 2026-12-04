@@ -1,5 +1,7 @@
 # Tagline Tango
 
+Play it: **<https://filn.net/taglinetango/>**
+
 A small browser game: match the AWS re:Invent booth slogan to the vendor.
 
 - 5 rounds per game, one vendor per round, three slogans to choose from
@@ -16,7 +18,7 @@ Grab `tagline-tango-<version>.zip` (or `.tar.gz`) from the
 web directory:
 
 ```bash
-unzip tagline-tango-v1.1.0.zip -d /var/www/html/tagline-tango
+unzip tagline-tango-v1.1.1.zip -d /var/www/html/tagline-tango
 ```
 
 The files sit at the archive root, so the game is served from wherever you unpack it. It also
@@ -25,21 +27,20 @@ works from a subpath, a CDN bucket or GitHub Pages.
 To build the archive yourself:
 
 ```bash
-./build.sh v1.1.0   # writes dist/tagline-tango-v1.1.0.zip and .tar.gz
+./build.sh v1.1.1   # writes dist/tagline-tango-v1.1.1.zip and .tar.gz
 ```
 
 ### Social sharing preview
 
 `og-image.png` (1200×630) is the link preview for Slack, LinkedIn, X, Facebook and others.
-Most of those crawlers only accept an **absolute** image URL, so when you know where the game
-will live, build with `SITE_URL`:
+Those crawlers need absolute URLs, so the tags point at the live copy,
+<https://filn.net/taglinetango/>. To host it somewhere else, build with `SITE_URL`:
 
 ```bash
-SITE_URL=https://example.com/tagline-tango/ ./build.sh v1.1.0
+SITE_URL=https://example.com/tagline-tango/ ./build.sh v1.1.1
 ```
 
-Without it the tags use relative paths, which some sites ignore. You can also edit the
-`og:image`, `og:url` and `twitter:image` tags in `index.html` by hand after unpacking.
+or edit the `og:image`, `og:url` and `twitter:image` tags in `index.html` after unpacking.
 
 The image is rendered from `tools/og-image.html`; after changing it run
 `tools/render-og.sh` (needs Google Chrome).

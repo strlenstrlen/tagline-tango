@@ -5,8 +5,8 @@
 #   ./build.sh v1.1.0
 #   SITE_URL=https://example.com/tagline-tango/ ./build.sh v1.1.0
 #
-# SITE_URL (optional) is where the game will be served. When set, the social-sharing
-# tags get absolute URLs, which Facebook, LinkedIn, Slack and X need to show the preview image.
+# Social-sharing tags default to https://filn.net/taglinetango/. Set SITE_URL to host the
+# game elsewhere; link-preview crawlers need these to be absolute URLs.
 set -euo pipefail
 cd "$(dirname "$0")"
 
@@ -23,13 +23,12 @@ if [[ -n "${SITE_URL:-}" ]]; then
 import sys
 url, path = sys.argv[1], sys.argv[2]
 s = open(path).read()
-s = s.replace('content="og-image.png"', f'content="{url}og-image.png"')
-s = s.replace('<meta property="og:url" content="./">', f'<meta property="og:url" content="{url}">')
+s = s.replace("https://filn.net/taglinetango/", url)
 open(path, "w").write(s)
 EOF
   echo "Social tags point at ${SITE_URL}"
 else
-  echo "SITE_URL not set: social tags use relative URLs (preview images may not show on some sites)"
+  echo "Social tags point at https://filn.net/taglinetango/ (set SITE_URL to change)"
 fi
 
 (cd dist/stage && zip -qr "../${NAME}.zip" "${FILES[@]}" -x '*/.*' && tar -czf "../${NAME}.tar.gz" --exclude='.*' "${FILES[@]}")
